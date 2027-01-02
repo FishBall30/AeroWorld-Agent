@@ -1,0 +1,41 @@
+scenario_id: A04_nominal_32uav_7sub
+group: A
+ground_truth_cause: nominal
+context_text: A synthetic aerial network supports hillside inspection over 4 terrain
+  peaks. It carries 118 flows across 7 subnets with a background load factor of 30%
+  and 100% of nominal bandwidth.
+n_nodes: 32
+n_subnets: 7
+n_flows: 118
+horizon: 50
+dt_s: 1.0
+area_m: 30000.0
+init_alt_m: 1650.0
+bg_load_factor: 0.3
+bw_scale_nominal: 1.0
+bw_scale_ood: 1.0
+ood_start_t: 9999
+terrain_peaks:
+- x: 6000.0
+  y: 7000.0
+  height_m: 1100.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+- x: 10500.0
+  y: 12300.0
+  height_m: 1280.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+- x: 15000.0
+  y: 17600.0
+  height_m: 1460.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+- x: 19500.0
+  y: 22900.0
+  height_m: 1640.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+jammers: []
+supplemental_n_nodes:
+- 48

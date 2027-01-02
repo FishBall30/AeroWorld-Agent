@@ -1,0 +1,47 @@
+scenario_id: A09_nominal_64uav_narrowjam
+group: A
+ground_truth_cause: nominal
+context_text: A synthetic aerial network supports river mapping over 3 terrain peaks.
+  It carries 116 flows across 6 subnets with a background load factor of 60% and 85%
+  of nominal bandwidth.
+n_nodes: 64
+n_subnets: 6
+n_flows: 116
+horizon: 50
+dt_s: 1.0
+area_m: 30000.0
+init_alt_m: 1650.0
+bg_load_factor: 0.6
+bw_scale_nominal: 0.85
+bw_scale_ood: 0.85
+ood_start_t: 9999
+terrain_peaks:
+- x: 6000.0
+  y: 7000.0
+  height_m: 1100.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+- x: 10500.0
+  y: 12300.0
+  height_m: 1280.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+- x: 15000.0
+  y: 17600.0
+  height_m: 1460.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+jammers:
+- jammer_id: jam_sens_mild
+  pos:
+  - 15000.0
+  - 15000.0
+  - 400.0
+  power_w: 15.0
+  target_bands:
+  - 2
+  mode: narrowband
+  active_start_t: 5
+  active_end_t: 50
+supplemental_n_nodes:
+- 48

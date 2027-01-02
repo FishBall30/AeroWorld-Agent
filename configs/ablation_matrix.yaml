@@ -1,0 +1,65 @@
+# configuration only. Disabling an experimental module never disables
+# the shared interpreter, external checks, observation policy or cost limits.
+full:
+  map_elites: true
+  ast_diff: true
+  z3_smt: true
+  red_team: true
+  active_probing: true
+  ss_ib: true
+  gvpo: true
+  slow_path: true
+A1:
+  map_elites: false
+  ast_diff: false
+  z3_smt: true
+  red_team: true
+  active_probing: true
+  ss_ib: true
+  gvpo: true
+  slow_path: true
+A2:
+  map_elites: true
+  ast_diff: true
+  z3_smt: false
+  red_team: true
+  active_probing: true
+  ss_ib: true
+  gvpo: true
+  slow_path: true
+A3:
+  map_elites: true
+  ast_diff: true
+  z3_smt: true
+  red_team: false
+  active_probing: true
+  ss_ib: true
+  gvpo: true
+  slow_path: true
+A4:
+  map_elites: true
+  ast_diff: true
+  z3_smt: true
+  red_team: true
+  active_probing: false
+  ss_ib: true
+  gvpo: true
+  slow_path: true
+A5:
+  map_elites: true
+  ast_diff: true
+  z3_smt: true
+  red_team: true
+  active_probing: true
+  ss_ib: false
+  gvpo: true
+  slow_path: true
+A6:
+  map_elites: true
+  ast_diff: true
+  z3_smt: true
+  red_team: true
+  active_probing: true
+  ss_ib: true
+  gvpo: false
+  slow_path: false

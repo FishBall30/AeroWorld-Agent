@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aeroworld-agent"
+version = "0.1.0"
+description = "Self-Evolving Neuro-Symbolic World Models for Aerial Cyber-Physical Networks"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "networkx>=3.3",
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "z3-solver>=4.13",
+    "openai>=1.50",
+    "httpx>=0.27",
+    "psutil>=6.0",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "tqdm>=4.66",
+    "pytest>=8.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"

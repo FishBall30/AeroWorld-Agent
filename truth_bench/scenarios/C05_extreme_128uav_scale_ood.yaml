@@ -1,0 +1,51 @@
+scenario_id: C05_extreme_128uav_scale_ood
+group: C
+evaluator_noise:
+  kind: drift_v1
+  seed: 7305
+ground_truth_cause: scale_128uav_extreme_bw25
+context_text: A regional mapping task uses 128 aerial nodes. Bandwidth falls to 25%
+  at step 22. Twenty nodes leave across steps 22 and 23.
+n_nodes: 128
+n_subnets: 10
+n_flows: 160
+horizon: 50
+dt_s: 1.0
+area_m: 38000.0
+init_alt_m: 1750.0
+bg_load_factor: 0.65
+bw_scale_nominal: 1.0
+bw_scale_ood: 0.25
+ood_start_t: 22
+node_churn_ratio: 0.15625
+churn_duration_steps: 2
+node_churn_step: 22
+terrain_peaks:
+- x: 10000.0
+  y: 12000.0
+  height_m: 1600.0
+  sigma_x: 2600.0
+  sigma_y: 2600.0
+- x: 20000.0
+  y: 24000.0
+  height_m: 1850.0
+  sigma_x: 2600.0
+  sigma_y: 2600.0
+- x: 29000.0
+  y: 14000.0
+  height_m: 1700.0
+  sigma_x: 2400.0
+  sigma_y: 2400.0
+jammers:
+- jammer_id: jam_c05
+  pos:
+  - 19000.0
+  - 19000.0
+  - 600.0
+  power_w: 600.0
+  target_bands:
+  - 1
+  - 2
+  mode: broadband
+  active_start_t: 22
+  active_end_t: 50

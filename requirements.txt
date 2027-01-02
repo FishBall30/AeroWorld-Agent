@@ -1,0 +1,33 @@
+# Batch 1 (install separately with CUDA 13.0 index URL):
+# torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+
+# Batch 2 (Core formal verification, simulation, agents, plotting)
+z3-solver>=4.13.0
+numpy>=1.26.0
+scipy>=1.13.0
+networkx>=3.3
+pydantic>=2.7.0
+jsonschema>=4.23,<5
+referencing>=0.35,<1
+filelock>=3.14,<5
+pyyaml>=6.0.1
+openai>=1.50.0
+httpx>=0.27.0
+psutil>=6.0.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+tqdm>=4.66.0
+pytest>=8.3.0
+coverage>=7.6,<8
+
+# Batch 3 (Local 4-bit QLoRA + Process-Verifiable GVPO on RTX 5070 Ti 12GB)
+transformers>=4.46.0
+accelerate>=1.0.0
+peft>=0.13.0
+bitsandbytes>=0.44.0
+trl>=0.12.0
+datasets>=3.0.0
+safetensors>=0.4.5
+
+# Native Windows window capture in Studio
+Pillow>=12.2

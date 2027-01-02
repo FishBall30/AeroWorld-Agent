@@ -1,0 +1,47 @@
+scenario_id: C03_extreme_64uav_bw28_reactive
+group: C
+evaluator_noise:
+  kind: drift_v1
+  seed: 7303
+ground_truth_cause: extreme_bw28_and_reactive_jam
+context_text: A forest survey uses 64 aerial nodes. Bandwidth falls to 28% at step
+  24. Ten nodes leave across steps 28 and 29.
+n_nodes: 64
+n_subnets: 6
+n_flows: 120
+horizon: 50
+dt_s: 1.0
+area_m: 32000.0
+init_alt_m: 1700.0
+bg_load_factor: 0.7
+bw_scale_nominal: 1.0
+bw_scale_ood: 0.28
+ood_start_t: 24
+node_churn_ratio: 0.15625
+churn_duration_steps: 2
+node_churn_step: 28
+terrain_peaks:
+- x: 11000.0
+  y: 11000.0
+  height_m: 1700.0
+  sigma_x: 2300.0
+  sigma_y: 2300.0
+- x: 21000.0
+  y: 21000.0
+  height_m: 1750.0
+  sigma_x: 2300.0
+  sigma_y: 2300.0
+jammers:
+- jammer_id: jam_c03_reactive
+  pos:
+  - 16000.0
+  - 16000.0
+  - 550.0
+  power_w: 650.0
+  target_bands:
+  - 1
+  - 2
+  mode: reactive
+  reactive_threshold_w: 10.0
+  active_start_t: 24
+  active_end_t: 50

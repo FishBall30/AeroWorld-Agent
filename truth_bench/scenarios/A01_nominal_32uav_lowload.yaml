@@ -1,0 +1,29 @@
+scenario_id: A01_nominal_32uav_lowload
+group: A
+ground_truth_cause: nominal
+context_text: A synthetic aerial network supports orchard mapping over 2 terrain peaks.
+  It carries 108 flows across 6 subnets with a background load factor of 30% and 100%
+  of nominal bandwidth.
+n_nodes: 32
+n_subnets: 6
+n_flows: 108
+horizon: 50
+dt_s: 1.0
+area_m: 30000.0
+init_alt_m: 1650.0
+bg_load_factor: 0.3
+bw_scale_nominal: 1.0
+bw_scale_ood: 1.0
+ood_start_t: 9999
+terrain_peaks:
+- x: 6000.0
+  y: 7000.0
+  height_m: 1100.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+- x: 10500.0
+  y: 12300.0
+  height_m: 1280.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+jammers: []

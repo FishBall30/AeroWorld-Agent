@@ -1,0 +1,23 @@
+scenario_id: B04_causal_delay_stall
+ground_truth_cause: delay_stall
+group: B
+context_text: A civil survey network has missed four consecutive on-time telemetry
+  updates. The source may request isolated tests of the affected service. Each test
+  returns the status of the same stream for the next three slots.
+n_nodes: 32
+n_subnets: 6
+n_flows: 108
+horizon: 50
+dt_s: 1.0
+area_m: 28000.0
+init_alt_m: 2800.0
+bg_load_factor: 0.5
+bw_scale_nominal: 1.0
+bw_scale_ood: 1.0
+ood_start_t: 9999
+terrain_peaks: []
+jammers: []
+matched_workload: true
+target_flow_id: 18
+relay_node_id: 1
+virtual_delay_ms: 300.0

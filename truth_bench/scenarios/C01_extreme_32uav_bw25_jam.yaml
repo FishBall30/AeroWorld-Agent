@@ -1,0 +1,46 @@
+scenario_id: C01_extreme_32uav_bw25_jam
+group: C
+evaluator_noise:
+  kind: drift_v1
+  seed: 7301
+ground_truth_cause: extreme_bw_compression_and_jamming
+context_text: A river survey uses 32 aerial nodes. Bandwidth falls to 25% at step
+  20. Five nodes leave across steps 25 and 26.
+n_nodes: 32
+n_subnets: 6
+n_flows: 112
+horizon: 50
+dt_s: 1.0
+area_m: 30000.0
+init_alt_m: 1600.0
+bg_load_factor: 0.7
+bw_scale_nominal: 1.0
+bw_scale_ood: 0.25
+ood_start_t: 20
+node_churn_ratio: 0.15625
+churn_duration_steps: 2
+node_churn_step: 25
+terrain_peaks:
+- x: 10000.0
+  y: 15000.0
+  height_m: 1500.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+- x: 20000.0
+  y: 15000.0
+  height_m: 1650.0
+  sigma_x: 2200.0
+  sigma_y: 2200.0
+jammers:
+- jammer_id: jam_c01
+  pos:
+  - 15000.0
+  - 15000.0
+  - 500.0
+  power_w: 450.0
+  target_bands:
+  - 1
+  - 2
+  mode: broadband
+  active_start_t: 20
+  active_end_t: 50
